@@ -76,3 +76,14 @@ The server file is configured to return a perfect score.
 - `EmotionDetection/__init__.py` makes `EmotionDetection` a valid Python package.
 - `emotion_detection.py` formats output with emotion scores and `dominant_emotion`.
 - `server.py` includes a root route and `/emotionDetector` endpoint.
+
+# Final Project - Emotion Detector
+
+This is the Final Project - Emotion Detector application.
+
+The project uses Watson NLP library to detect emotions from text.
+
+## Project Details
+
+- Task: Final Project - Emotion Detector
+- Technology: Python, Flask, Watson NLP
